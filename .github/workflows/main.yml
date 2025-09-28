@@ -1,0 +1,23 @@
+# A simple name for your workflow
+name: My Email Step Action
+
+# This tells the action when to run:
+# - on: push -> Runs every time you push code
+# - workflow_dispatch: -> Allows you to run it manually from the Actions tab
+on: [push, workflow_dispatch]
+
+# Defines the jobs to be run
+jobs:
+  build:
+    # The type of virtual machine to run the job on
+    runs-on: ubuntu-latest
+
+    # A sequence of tasks to be executed
+    steps:
+      # This is the step that fulfills the requirement.
+      # The name of the step contains your email address.
+      - name: 22f2000771@ds.study.iitm.ac.in
+        run: echo "Action step with email name executed successfully!"
+
+      - name: Another Step
+        run: echo "This is the second step."
